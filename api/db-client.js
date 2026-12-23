@@ -42,7 +42,7 @@ export const fallbackProfile = {
   book_rating: '5.0',
   book_reviews_count: 4,
   book_shipping_note: '',
-  book_image_url: '/images/bribooks-listing.png',
+  book_image_url: '/images/bribooks-listing.svg',
 };
 
 export default supabase;

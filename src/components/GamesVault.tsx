@@ -152,7 +152,7 @@ export default function GamesVault({
           <div className="grid items-stretch lg:grid-cols-12">
             <div className="relative min-h-[200px] lg:col-span-5">
               <img
-                src="/images/pokemon-zone.png"
+                src="/images/pokemon-zone.svg"
                 alt="Retro handheld monster adventure atmospheric world"
                 className="h-full w-full object-cover"
               />

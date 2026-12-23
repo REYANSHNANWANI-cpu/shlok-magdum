@@ -51,7 +51,7 @@ export default function FootballSection({ entries, onAdd, onEdit, onDelete }: Fo
           <div className="lg:col-span-5">
             <div className="relative h-full min-h-[260px] overflow-hidden rounded-3xl border border-white/12 bg-[#131720]">
               <img
-                src="/images/football-turf.png"
+                src="/images/football-turf.svg"
                 alt="Floodlit soccer pitch at night with classic black-and-white soccer ball on turf"
                 className="h-full w-full object-cover"
               />

@@ -161,7 +161,7 @@ export default function HeroSection({
             <div className="relative overflow-hidden rounded-3xl border border-white/12 bg-[#131720] p-3 shadow-2xl shadow-black/50">
               <div className="relative aspect-[16/10] overflow-hidden rounded-2xl border border-white/8 bg-[#0E1118]">
                 <img
-                  src="/images/hero-dossier.png"
+                  src="/images/hero-dossier.svg"
                   alt="Stylized still life of a book, game controller, and classic round soccer ball"
                   className="h-full w-full object-cover"
                 />

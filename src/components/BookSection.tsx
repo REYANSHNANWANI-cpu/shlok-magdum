@@ -19,7 +19,7 @@ interface BookSectionProps {
 }
 
 export default function BookSection({ profile, onZoomImage, onEditBook }: BookSectionProps) {
-  const imageSrc = profile.book_image_url || '/images/bribooks-listing.png';
+  const imageSrc = profile.book_image_url?.replace(/\.png$/, '.svg') || '/images/bribooks-listing.svg';
 
   return (
     <section id="book" className="border-b border-white/8 bg-[#0E1118] py-16 sm:py-20">

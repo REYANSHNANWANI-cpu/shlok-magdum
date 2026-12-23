@@ -87,7 +87,7 @@ export default async function handler(req, res) {
       } else {
         const { data, error } = await supabase
           .from('profile_meta')
-          .insert({ ...payload, book_image_url: '/images/bribooks-listing.png' })
+          .insert({ ...payload, book_image_url: '/images/bribooks-listing.svg' })
           .select()
           .single();
         if (error) throw error;
